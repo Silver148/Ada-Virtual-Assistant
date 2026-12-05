@@ -154,6 +154,7 @@ compile_llama-server:
 				-DLLAMA_BUILD_TOOLS=ON \
 				-DLLAMA_BUILD_SERVER=ON \
 				-DLLAMA_BUILD_UI=OFF \
+				-DLLAMA_USE_PREBUILT_UI=OFF \
 				-DLLAMA_BUILD_APP=OFF \
 				llama.cpp; \
 	else \
@@ -174,6 +175,7 @@ compile_llama-server:
 				-DLLAMA_BUILD_TOOLS=ON \
 				-DLLAMA_BUILD_SERVER=ON \
 				-DLLAMA_BUILD_UI=OFF \
+				-DLLAMA_USE_PREBUILT_UI=OFF \
 				-DLLAMA_BUILD_APP=OFF \
 				llama.cpp; \
 	fi
