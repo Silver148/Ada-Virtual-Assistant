@@ -9,5 +9,4 @@ obj
 .vscode
 
 # If you use Zed or other IDE with IntelliSense clangd
-#
 .clangd
